@@ -18,7 +18,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 # Une voix fixe par personnage : le choix est conservé pendant tout l'épisode.
 # Les identifiants sont des voix françaises répertoriées par Microsoft.
 VOICE_PROFILES = {
-    "Narrateur": ["fr-FR-RemyMultilingualNeural", "fr-FR-HenriNeural"],
+    "Narrateur": ["fr-FR-LucienMultilingualNeural", "fr-FR-YvesNeural"],
     "Noé": ["fr-FR-JeromeNeural", "fr-FR-YvesNeural", "fr-FR-HenriNeural"],
     "Lina": ["fr-FR-EloiseNeural", "fr-FR-CoralieNeural", "fr-FR-DeniseNeural"],
     "Sami": ["fr-FR-ClaudeNeural", "fr-FR-JeromeNeural", "fr-FR-HenriNeural"],
