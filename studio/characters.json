@@ -1,0 +1,11 @@
+{
+  "Noé": {"age": 12, "role": "protagoniste", "traits": ["inventif", "imaginatif", "débrouillard", "agit avant de réfléchir"], "visual_lock": "visage enfantin de 12 ans, cheveux bruns courts légèrement ébouriffés, silhouette moyenne, tenue décontractée colorée, conserver exactement le même visage, la même coiffure et les mêmes proportions"},
+  "Lina": {"age": 12, "role": "amie", "traits": ["intelligente", "observatrice", "courageuse", "aime avoir raison"], "visual_lock": "visage enfantin de 12 ans, cheveux bruns longs attachés en queue-de-cheval, silhouette moyenne, tenue pratique colorée, conserver exactement le même visage, la même coiffure et les mêmes proportions"},
+  "Sami": {"age": 11, "role": "ami inventeur", "traits": ["passionné de sciences et technologie", "curieux", "ses inventions dérapent souvent"], "visual_lock": "visage enfantin de 11 ans, cheveux noirs courts, lunettes rondes, silhouette mince, vêtements pratiques avec détails technologiques, conserver exactement le même visage et les mêmes proportions"},
+  "Zoé": {"age": 12, "role": "amie sportive", "traits": ["énergique", "drôle", "intrépide", "agit vite"], "visual_lock": "visage enfantin de 12 ans, cheveux roux attachés, silhouette sportive, tenue de sport colorée, conserver exactement le même visage et les mêmes proportions"},
+  "Tom": {"age": 11, "role": "ami comique", "traits": ["gentil", "gourmand", "maladroit", "excuses improbables"], "visual_lock": "visage enfantin de 11 ans, cheveux châtains bouclés, silhouette un peu ronde, vêtements confortables, conserver exactement le même visage et les mêmes proportions"},
+  "M. Martin": {"role": "enseignant", "traits": ["strict mais attachant"], "visual_lock": "adulte, cheveux bruns, lunettes discrètes, tenue d'enseignant sobre, identité constante"},
+  "Mme Rose": {"role": "directrice", "traits": ["intelligente", "autoritaire", "drôle"], "visual_lock": "adulte, coiffure soignée, tenue professionnelle élégante, identité constante"},
+  "Papi Jo": {"role": "grand-père", "traits": ["excentrique", "conseils surprenants"], "visual_lock": "grand-père souriant, cheveux gris, vêtements confortables, identité constante"},
+  "Mère de Noé": {"role": "parent", "traits": ["affectueuse", "voit clair dans les bêtises de Noé"], "visual_lock": "adulte, apparence chaleureuse, tenue contemporaine, identité constante"}
+}
