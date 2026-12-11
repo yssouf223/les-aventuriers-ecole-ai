@@ -1,0 +1,153 @@
+{
+  "title": "Le premier jour de Noé",
+  "episode": 1,
+  "scenes": [
+    {
+      "name": "Arrivée à Horizon",
+      "lines": [
+        [
+          "Narrateur",
+          "À Belleville, l'École Horizon s'éveille. Et aujourd'hui, Noé a décidé que personne n'oublierait son premier jour."
+        ],
+        [
+          "Noé",
+          "J'ai préparé une entrée spectaculaire. Simple, élégante et absolument impossible à rater."
+        ],
+        [
+          "Lina",
+          "Quand tu dis impossible à rater, tu veux dire impossible à oublier ou impossible à réparer ?"
+        ],
+        [
+          "Noé",
+          "Les deux, si tout se passe bien !"
+        ]
+      ]
+    },
+    {
+      "name": "Le plan secret",
+      "lines": [
+        [
+          "Sami",
+          "J'ai construit un petit système pour déclencher une pluie de confettis. Il suffit d'appuyer ici."
+        ],
+        [
+          "Zoé",
+          "Et si ça ne marche pas ?"
+        ],
+        [
+          "Sami",
+          "Alors on aura une expérience scientifique très intéressante."
+        ],
+        [
+          "Tom",
+          "Est-ce que les confettis sont comestibles ? C'est juste pour prévoir."
+        ]
+      ]
+    },
+    {
+      "name": "Le déclenchement",
+      "lines": [
+        [
+          "Noé",
+          "Tout le monde en place. Trois, deux, un… bienvenue à moi-même !"
+        ],
+        [
+          "Sami",
+          "Petite précision : le bouton rouge est le bouton d'arrêt."
+        ],
+        [
+          "Lina",
+          "Sami… lequel est le bouton de démarrage ?"
+        ],
+        [
+          "Sami",
+          "Je crois qu'on vient de le découvrir."
+        ]
+      ]
+    },
+    {
+      "name": "La pagaille",
+      "lines": [
+        [
+          "Narrateur",
+          "Au lieu d'une pluie de confettis, le système déclenche une série de petites surprises dans la cour."
+        ],
+        [
+          "Zoé",
+          "Ça bouge ! Je m'en occupe !"
+        ],
+        [
+          "Tom",
+          "Moi, je protège le goûter. C'est une mission essentielle."
+        ],
+        [
+          "Noé",
+          "Pourquoi mon entrée ressemble-t-elle à un exercice d'évacuation ?"
+        ]
+      ]
+    },
+    {
+      "name": "L'observation de Lina",
+      "lines": [
+        [
+          "Lina",
+          "Arrêtez-vous ! Regardez le câble près du banc. Il est coincé sous la roue du chariot."
+        ],
+        [
+          "Sami",
+          "C'est pour ça que le mécanisme ne revient pas à zéro."
+        ],
+        [
+          "Noé",
+          "Donc mon plan avait juste besoin d'un petit détail : un plan de secours."
+        ],
+        [
+          "Lina",
+          "Et peut-être d'une répétition."
+        ]
+      ]
+    },
+    {
+      "name": "Réparer ensemble",
+      "lines": [
+        [
+          "Zoé",
+          "Je bloque le chariot. Sami, tu peux débrancher le système ?"
+        ],
+        [
+          "Sami",
+          "C'est fait. Cette fois, j'ai vérifié deux fois."
+        ],
+        [
+          "Tom",
+          "Et moi, j'ai sauvé les goûters. Aucun biscuit n'a été perdu."
+        ],
+        [
+          "Noé",
+          "Merci l'équipe. La prochaine fois, on fera une entrée discrète."
+        ]
+      ]
+    },
+    {
+      "name": "La chute",
+      "lines": [
+        [
+          "M. Martin",
+          "Noé, je dois reconnaître que votre arrivée a été… remarquée."
+        ],
+        [
+          "Noé",
+          "Merci, monsieur. C'était presque prévu."
+        ],
+        [
+          "Lina",
+          "Presque, c'est le mot important."
+        ],
+        [
+          "Narrateur",
+          "À l'École Horizon, une chose est sûre : avec cette bande d'amis, même une journée ordinaire peut devenir une aventure."
+        ]
+      ]
+    }
+  ]
+}
