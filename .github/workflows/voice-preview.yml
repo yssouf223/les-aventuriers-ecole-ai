@@ -1,0 +1,31 @@
+name: Générer les voix du pilote
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  voice-preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Récupérer le projet
+        uses: actions/checkout@v4
+      - name: Installer Python et FFmpeg
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+      - name: Générer la piste vocale du pilote
+        run: python -m studio.voice
+      - name: Conserver l'aperçu vocal
+        uses: actions/upload-artifact@v4
+        with:
+          name: aventuriers-episode-01-voix
+          path: output/voice/episode-01-voix.mp3
+          if-no-files-found: error
