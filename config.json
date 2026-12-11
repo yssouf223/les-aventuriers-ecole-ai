@@ -1,0 +1,33 @@
+{
+  "series": {
+    "title": "Les Aventuriers de l'École",
+    "language": "fr",
+    "episode_minutes": 5,
+    "aspect_ratio": "16:9",
+    "target_resolution": "1920x1080",
+    "audience": "family",
+    "tone": ["humour intelligent", "amitié", "aventures scolaires", "comédie familiale"],
+    "school": "École Horizon",
+    "city": "Belleville"
+  },
+  "schedule": {
+    "timezone": "Africa/Bamako",
+    "day": "Saturday",
+    "time": "18:00",
+    "cron_utc": "0 18 * * 6",
+    "note": "Bamako is UTC+0; verify daylight-saving rules if the deployment region changes."
+  },
+  "production": {
+    "provider": "none",
+    "render_mode": "script_only",
+    "allow_upload": false,
+    "max_episode_seconds": 300,
+    "scene_seconds": 8,
+    "output_dir": "output"
+  },
+  "continuity": {
+    "strict_character_identity": true,
+    "avoid_repeated_topics": true,
+    "separate_facts_from_fiction": true
+  }
+}
