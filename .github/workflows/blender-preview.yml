@@ -18,16 +18,22 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y blender ffmpeg
+          mkdir -p "$GITHUB_WORKSPACE/output/blender"
 
-      - name: Construire la scène 3D réutilisable
-        run: blender -b --python studio/blender_starter.py
-
-      - name: Rendre l'animation de démonstration
+      - name: Construire et vérifier la scène 3D
         run: |
-          blender -b output/blender/aventuriers_starter.blend -a
-          ffmpeg -y -framerate 24 -i output/blender/frame_%04d.png \
+          echo "Workspace: $GITHUB_WORKSPACE"
+          blender --background --python "$GITHUB_WORKSPACE/studio/blender_starter.py"
+          echo "Fichiers créés :"
+          find "$GITHUB_WORKSPACE/output" -maxdepth 3 -type f -print || true
+          test -s "$GITHUB_WORKSPACE/output/blender/aventuriers_starter.blend"
+
+      - name: Rendre et assembler l'aperçu
+        run: |
+          blender --background "$GITHUB_WORKSPACE/output/blender/aventuriers_starter.blend" --render-anim
+          ffmpeg -y -framerate 24 -i "$GITHUB_WORKSPACE/output/blender/frame_%04d.png" \
             -c:v libx264 -preset veryfast -crf 25 -pix_fmt yuv420p \
-            -movflags +faststart output/blender/preview.mp4
+            -movflags +faststart "$GITHUB_WORKSPACE/output/blender/preview.mp4"
 
       - name: Publier les fichiers de démonstration
         uses: actions/upload-artifact@v4
