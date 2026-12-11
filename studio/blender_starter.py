@@ -129,7 +129,14 @@ fill=bpy.context.object; fill.name="Soft fill"; fill.data.energy=700; fill.data.
 fill.rotation_euler=(math.radians(20),0,math.radians(150))
 
 scene=bpy.context.scene
-scene.render.engine="BLENDER_EEVEE_NEXT" if bpy.app.version >= (4,2,0) else "BLENDER_EEVEE"
+# Blender package on GitHub runners may expose a different engine set.
+available_engines = {item.identifier for item in scene.render.bl_rna.properties["engine"].enum_items}
+if "BLENDER_EEVEE_NEXT" in available_engines:
+    scene.render.engine = "BLENDER_EEVEE_NEXT"
+elif "BLENDER_EEVEE" in available_engines:
+    scene.render.engine = "BLENDER_EEVEE"
+else:
+    scene.render.engine = "BLENDER_WORKBENCH"
 scene.render.resolution_x=1280
 scene.render.resolution_y=720
 scene.render.resolution_percentage=50
