@@ -1,0 +1,17 @@
+{
+  "season": 1,
+  "episodes": [
+    {"number": 1, "title": "Le premier jour de Noé", "premise": "Noé veut faire une entrée inoubliable à l'École Horizon, mais son plan attire l'attention de toute l'école."},
+    {"number": 2, "title": "Le contrôle surprise", "premise": "Une rumeur sur un contrôle déclenche une préparation collective beaucoup trop compliquée."},
+    {"number": 3, "title": "Le robot incontrôlable", "premise": "Le prototype de Sami comprend une consigne de travers et transforme une journée ordinaire en course-poursuite comique."},
+    {"number": 4, "title": "Le mystérieux sac disparu", "premise": "Les amis mènent une enquête pour retrouver un sac qui n'a peut-être jamais quitté l'école."},
+    {"number": 5, "title": "La guerre des équipes", "premise": "Une compétition amicale entre classes devient une bataille d'ingéniosité."},
+    {"number": 6, "title": "Le nouveau professeur", "premise": "Les élèves tentent de deviner les habitudes d'un nouveau professeur et se trompent sur toute la ligne."},
+    {"number": 7, "title": "La journée sans téléphone", "premise": "Une journée sans écrans oblige les amis à inventer de nouvelles façons de communiquer."},
+    {"number": 8, "title": "Le concours de talents", "premise": "Chacun prépare un numéro spectaculaire, avec des résultats inattendus."},
+    {"number": 9, "title": "Le mensonge de Tom", "premise": "Une petite excuse de Tom devient une histoire de plus en plus difficile à démêler."},
+    {"number": 10, "title": "L'excursion catastrophique", "premise": "Une sortie scolaire bien organisée accumule les petits imprévus."},
+    {"number": 11, "title": "Le secret de la salle interdite", "premise": "Les amis cherchent à comprendre pourquoi une salle reste fermée et découvrent une explication inattendue."},
+    {"number": 12, "title": "Le grand spectacle de l'école", "premise": "Toute l'école prépare un spectacle où chacun devra apprendre à faire confiance aux autres."}
+  ]
+}
