@@ -1,151 +1,344 @@
 {
   "title": "Le premier jour de Noé",
   "episode": 1,
+  "target_duration_seconds": 300,
+  "synopsis": "Pour marquer son arrivée à l'École Horizon, Noé prépare une entrée spectaculaire avec l'aide de ses nouveaux amis. Le gadget à confettis de Sami se dérègle, transformant la cour en parcours chaotique. Grâce à l'observation de Lina et à l'entraide du groupe, la bande répare l'installation et comprend qu'une bonne aventure se prépare à plusieurs.",
   "scenes": [
     {
-      "name": "Arrivée à Horizon",
+      "name": "Une arrivée remarquée",
+      "location": "Entrée principale de l'École Horizon, matin ensoleillé, élèves qui arrivent au loin.",
+      "visual_beats": [
+        "Plan large de l'école et de la cour qui s'éveille, puis travelling vers Noé près du portail.",
+        "Noé ajuste son sac, prend une pose héroïque et avance avec un grand sourire.",
+        "Lina rejoint Noé et observe son air mystérieux avec un sourcil levé."
+      ],
       "lines": [
         [
           "Narrateur",
-          "À Belleville, l'École Horizon s'éveille. Et aujourd'hui, Noé a décidé que personne n'oublierait son premier jour."
+          "À Belleville, le soleil se lève sur l'École Horizon. Les élèves retrouvent leurs amis, les portes s'ouvrent et une nouvelle journée commence. Pour Noé, pourtant, ce n'est pas une journée ordinaire : c'est son premier jour, et il a décidé de faire une entrée dont tout le monde se souviendra."
         ],
         [
           "Noé",
-          "J'ai préparé une entrée spectaculaire. Simple, élégante et absolument impossible à rater."
+          "J'ai tout prévu. Une arrivée spectaculaire, un effet surprise et un sourire parfaitement naturel. Dans quelques secondes, je serai officiellement la personne la plus célèbre de cette école."
         ],
         [
           "Lina",
-          "Quand tu dis impossible à rater, tu veux dire impossible à oublier ou impossible à réparer ?"
+          "Tu viens juste d'arriver et tu as déjà organisé ta propre cérémonie ? C'est ambitieux. Tu as aussi prévu un discours de remerciement ?"
         ],
         [
           "Noé",
-          "Les deux, si tout se passe bien !"
+          "Seulement si on m'applaudit assez longtemps."
         ]
       ]
     },
     {
-      "name": "Le plan secret",
+      "name": "L'équipe secrète",
+      "location": "Cour de récréation près d'un banc, petit chariot et matériel de bricolage scolaire.",
+      "visual_beats": [
+        "Plan moyen sur Sami qui dévoile son petit chariot équipé d'un gadget coloré.",
+        "Zoé examine les roues tandis que Tom se penche vers la boîte de confettis.",
+        "Noé rassemble le groupe et explique son idée avec des gestes exagérément sérieux."
+      ],
       "lines": [
         [
           "Sami",
-          "J'ai construit un petit système pour déclencher une pluie de confettis. Il suffit d'appuyer ici."
+          "J'ai une solution technique. Ce petit appareil doit lancer des confettis au-dessus de vous, comme une pluie de fête. Le chariot avance doucement, le mécanisme tourne, et tout le monde est impressionné."
         ],
         [
           "Zoé",
-          "Et si ça ne marche pas ?"
+          "Et si le chariot part dans l'autre direction ?"
         ],
         [
           "Sami",
-          "Alors on aura une expérience scientifique très intéressante."
+          "Il ne devrait pas. J'ai testé les roues, le moteur et le bouton. Enfin… presque tout."
         ],
         [
           "Tom",
-          "Est-ce que les confettis sont comestibles ? C'est juste pour prévoir."
-        ]
-      ]
-    },
-    {
-      "name": "Le déclenchement",
-      "lines": [
-        [
-          "Noé",
-          "Tout le monde en place. Trois, deux, un… bienvenue à moi-même !"
-        ],
-        [
-          "Sami",
-          "Petite précision : le bouton rouge est le bouton d'arrêt."
+          "J'ai une question importante : les confettis sont-ils comestibles ? Je demande pour la sécurité alimentaire."
         ],
         [
           "Lina",
-          "Sami… lequel est le bouton de démarrage ?"
+          "Tom, ce sont des morceaux de papier."
         ],
         [
-          "Sami",
-          "Je crois qu'on vient de le découvrir."
+          "Tom",
+          "Alors je retire ma candidature au goûter expérimental."
         ]
       ]
     },
     {
-      "name": "La pagaille",
+      "name": "Les préparatifs",
+      "location": "Même coin de la cour, le groupe prépare le chariot à l'écart du passage.",
+      "visual_beats": [
+        "Gros plan sur Sami qui vérifie les fils et montre deux boutons de couleurs différentes.",
+        "Lina lit les petites étiquettes tandis que Noé place les amis selon son plan.",
+        "Tom protège le sac de goûter et Zoé se met en position pour retenir le chariot."
+      ],
+      "lines": [
+        [
+          "Sami",
+          "Voici le bouton vert pour démarrer et le bouton rouge pour arrêter. Il ne faut surtout pas les confondre."
+        ],
+        [
+          "Noé",
+          "Évidemment. Je suis un professionnel de l'organisation. J'ai même dessiné un plan."
+        ],
+        [
+          "Lina",
+          "Ton plan est à l'envers."
+        ],
+        [
+          "Noé",
+          "C'est une vue stratégique depuis le futur."
+        ],
+        [
+          "Zoé",
+          "Je peux retenir le chariot si besoin. Mais dites-moi quand, parce que je n'ai pas envie de courir après lui toute la matinée."
+        ],
+        [
+          "Tom",
+          "Moi, je reste près du goûter. Chacun son talent."
+        ]
+      ]
+    },
+    {
+      "name": "Le grand lancement",
+      "location": "Cour centrale, espace dégagé devant le banc, élèves en arrière-plan.",
+      "visual_beats": [
+        "Noé se place au centre et lève les bras comme un présentateur de spectacle.",
+        "Sami tend la main vers le panneau de commande; Lina remarque un détail mais hésite.",
+        "Le chariot démarre brusquement et une première poignée de confettis jaillit dans l'air."
+      ],
+      "lines": [
+        [
+          "Noé",
+          "Mesdames et messieurs, chers amis, bienvenue à l'événement de l'année ! Je vous présente… mon arrivée !"
+        ],
+        [
+          "Lina",
+          "Il n'y a que nous cinq, Noé."
+        ],
+        [
+          "Noé",
+          "Les grandes carrières commencent toujours devant un petit public."
+        ],
+        [
+          "Sami",
+          "Prêt ? Trois, deux, un…"
+        ],
+        [
+          "Noé",
+          "Attends ! Je n'ai pas encore pris ma pose finale !"
+        ],
+        [
+          "Sami",
+          "Trop tard. Le système est lancé !"
+        ]
+      ]
+    },
+    {
+      "name": "Le gadget s'emballe",
+      "location": "Cour centrale, chariot qui roule lentement et confettis qui volent sans danger.",
+      "visual_beats": [
+        "Plan large du chariot qui roule en cercle pendant que les confettis tourbillonnent.",
+        "Zoé court à côté du chariot sans le brusquer; Tom protège maladroitement le goûter.",
+        "Noé tente de garder sa pose héroïque tandis que Lina suit le mouvement du regard."
+      ],
       "lines": [
         [
           "Narrateur",
-          "Au lieu d'une pluie de confettis, le système déclenche une série de petites surprises dans la cour."
+          "La pluie de confettis se transforme rapidement en petite tempête colorée. Le chariot avance en cercle, le mécanisme continue de tourner et les amis découvrent que le spectacle est beaucoup plus long que prévu."
         ],
         [
           "Zoé",
-          "Ça bouge ! Je m'en occupe !"
+          "Je confirme : il ne va pas dans l'autre direction. Il va dans toutes les directions !"
         ],
         [
           "Tom",
-          "Moi, je protège le goûter. C'est une mission essentielle."
+          "Pas de panique ! Le goûter est sous protection. Enfin… sauf le biscuit qui vient de s'envoler."
         ],
         [
           "Noé",
-          "Pourquoi mon entrée ressemble-t-elle à un exercice d'évacuation ?"
+          "Ce n'était pas exactement l'effet prévu. Mais reconnaissez que c'est spectaculaire !"
+        ],
+        [
+          "Lina",
+          "C'est surtout très difficile à arrêter."
         ]
       ]
     },
     {
-      "name": "L'observation de Lina",
+      "name": "Le mystère du câble",
+      "location": "Près du banc, câble du dispositif coincé sous une roue du chariot.",
+      "visual_beats": [
+        "Lina se baisse et observe attentivement la roue arrière du chariot.",
+        "Insert détaillé sur le câble coincé sous la roue, puis retour sur le visage concentré de Lina.",
+        "Les autres se rapprochent et suivent du regard le doigt de Lina."
+      ],
       "lines": [
         [
           "Lina",
-          "Arrêtez-vous ! Regardez le câble près du banc. Il est coincé sous la roue du chariot."
+          "Stop ! Ne courez plus. Regardez ici : le câble est coincé sous la roue arrière. Le chariot tire dessus à chaque tour."
         ],
         [
           "Sami",
-          "C'est pour ça que le mécanisme ne revient pas à zéro."
+          "Mais oui ! Le capteur croit que le moteur doit continuer. C'est pour ça que le bouton d'arrêt ne répond pas correctement."
         ],
         [
           "Noé",
-          "Donc mon plan avait juste besoin d'un petit détail : un plan de secours."
+          "Donc ce n'est pas mon discours qui a déclenché la tempête ?"
         ],
         [
           "Lina",
-          "Et peut-être d'une répétition."
+          "Non. Pour une fois, tu n'es pas responsable de tout."
+        ],
+        [
+          "Tom",
+          "C'est rassurant. On pourra donc accuser le câble au prochain goûter."
         ]
       ]
     },
     {
-      "name": "Réparer ensemble",
+      "name": "Le plan de secours",
+      "location": "Même emplacement, groupe réuni autour du chariot immobilisé progressivement.",
+      "visual_beats": [
+        "Sami explique le problème avec des gestes, Lina indique une zone sûre pour intervenir.",
+        "Zoé stabilise le chariot pendant que Noé éloigne les sacs et les objets du passage.",
+        "Tom ramasse les goûters tombés tandis que le groupe se prépare à agir."
+      ],
+      "lines": [
+        [
+          "Sami",
+          "Il faut d'abord couper l'alimentation, puis libérer le câble. Personne ne touche aux roues tant que le moteur tourne."
+        ],
+        [
+          "Zoé",
+          "Compris. Je tiens le chariot sans le pousser. Noé, éloigne les sacs du passage."
+        ],
+        [
+          "Noé",
+          "Mission acceptée. Cette fois, je suis le plan dans le bon sens."
+        ],
+        [
+          "Lina",
+          "Je surveille le câble. Sami, tu peux couper l'alimentation quand Zoé te le dit."
+        ],
+        [
+          "Tom",
+          "Et moi, je récupère les provisions. Une équipe efficace protège aussi les biscuits."
+        ]
+      ]
+    },
+    {
+      "name": "Tous ensemble",
+      "location": "Cour près du banc, dispositif arrêté et câble dégagé avec prudence.",
+      "visual_beats": [
+        "Sami coupe l'alimentation et vérifie que le mécanisme est immobile.",
+        "Zoé maintient le chariot; Lina libère le câble avec Sami, sans geste brusque.",
+        "Noé aide à ranger le matériel et le groupe échange un sourire soulagé."
+      ],
       "lines": [
         [
           "Zoé",
-          "Je bloque le chariot. Sami, tu peux débrancher le système ?"
+          "Le chariot ne bouge plus. Vous pouvez vérifier."
         ],
         [
           "Sami",
-          "C'est fait. Cette fois, j'ai vérifié deux fois."
+          "Alimentation coupée. Le câble est libre. Et cette fois, j'ai vérifié deux fois."
         ],
         [
-          "Tom",
-          "Et moi, j'ai sauvé les goûters. Aucun biscuit n'a été perdu."
+          "Lina",
+          "Très bien. On fera un vrai essai plus tard, dans un endroit adapté et avec un adulte."
         ],
         [
           "Noé",
-          "Merci l'équipe. La prochaine fois, on fera une entrée discrète."
+          "Je reconnais que mon entrée aurait été meilleure avec une répétition."
+        ],
+        [
+          "Tom",
+          "Et avec des confettis en papier plus lourd. Ceux-là ont essayé de manger mon sandwich."
+        ],
+        [
+          "Sami",
+          "Le papier ne mange pas, Tom."
+        ],
+        [
+          "Tom",
+          "Alors explique-moi pourquoi mon sandwich a disparu."
         ]
       ]
     },
     {
-      "name": "La chute",
+      "name": "La remarque de M. Martin",
+      "location": "Cour de l'école, M. Martin arrive et découvre les confettis au sol.",
+      "visual_beats": [
+        "M. Martin entre dans la cour et s'arrête devant le chariot et les confettis.",
+        "Champ-contrechamp entre M. Martin et Noé, qui tente de rester très digne.",
+        "Lina et les amis échangent un regard amusé derrière Noé."
+      ],
       "lines": [
         [
           "M. Martin",
-          "Noé, je dois reconnaître que votre arrivée a été… remarquée."
+          "Je vois que la journée a commencé avec beaucoup d'énergie. Quelqu'un veut m'expliquer pourquoi la cour ressemble à une fête ?"
         ],
         [
           "Noé",
-          "Merci, monsieur. C'était presque prévu."
+          "C'était une démonstration de bienvenue, monsieur. Un peu plus interactive que prévu."
+        ],
+        [
+          "Sami",
+          "Le mécanisme a eu un petit défaut technique. Nous l'avons arrêté et nous allons tout ranger."
+        ],
+        [
+          "M. Martin",
+          "J'apprécie que vous ayez travaillé ensemble pour régler le problème. Mais la prochaine invention devra être présentée avant son lancement."
+        ],
+        [
+          "Zoé",
+          "Promis, monsieur. La prochaine fois, on fera un essai sans public."
+        ],
+        [
+          "Tom",
+          "Et sans goûter à proximité. C'est plus prudent."
+        ]
+      ]
+    },
+    {
+      "name": "Une nouvelle bande d'amis",
+      "location": "Cour propre, groupe réuni devant l'école, lumière douce de fin de matinée.",
+      "visual_beats": [
+        "Les amis ramassent les derniers confettis et rangent le matériel ensemble.",
+        "Noé et Lina se tapent dans la main; Sami observe son gadget avec une nouvelle idée.",
+        "Plan final du groupe qui rit devant l'École Horizon, caméra qui recule doucement."
+      ],
+      "lines": [
+        [
+          "Noé",
+          "Finalement, mon premier jour n'est pas exactement comme je l'avais imaginé."
         ],
         [
           "Lina",
-          "Presque, c'est le mot important."
+          "C'est vrai. Mais tu as réussi à te faire remarquer."
+        ],
+        [
+          "Noé",
+          "Et surtout, j'ai trouvé une équipe. La prochaine aventure sera encore plus spectaculaire."
+        ],
+        [
+          "Sami",
+          "J'ai déjà une idée pour améliorer le mécanisme."
+        ],
+        [
+          "Zoé",
+          "On en parlera après les cours."
+        ],
+        [
+          "Tom",
+          "Et moi, j'ai une idée pour améliorer le goûter."
         ],
         [
           "Narrateur",
-          "À l'École Horizon, une chose est sûre : avec cette bande d'amis, même une journée ordinaire peut devenir une aventure."
+          "À l'École Horizon, les journées ne se passent jamais tout à fait comme prévu. Mais avec un peu d'amitié, beaucoup d'imagination et quelques précautions, chaque imprévu peut devenir une belle aventure."
         ]
       ]
     }
