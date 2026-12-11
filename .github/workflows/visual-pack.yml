@@ -1,0 +1,26 @@
+name: Préparer le dossier visuel 3D du pilote
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  visual-pack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le projet
+        uses: actions/checkout@v4
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Générer les prompts visuels
+        run: python -m studio.visual
+      - name: Conserver le dossier visuel
+        uses: actions/upload-artifact@v4
+        with:
+          name: aventuriers-episode-01-visual-pack
+          path: output/visual/
+          if-no-files-found: error
