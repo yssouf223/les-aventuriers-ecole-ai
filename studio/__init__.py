@@ -1,0 +1,1 @@
+"""Studio de production des Aventuriers de l'École."""
