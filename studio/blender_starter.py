@@ -139,7 +139,11 @@ else:
     scene.render.engine = "BLENDER_WORKBENCH"
 scene.render.resolution_x=1280
 scene.render.resolution_y=720
-scene.render.resolution_percentage=50
+scene.render.resolution_percentage=40
+# Keep the cloud preview fast enough for the GitHub Actions time limit.
+# EEVEE uses temporal render samples; 16 is sufficient for this low-resolution preview.
+if hasattr(scene, "eevee") and hasattr(scene.eevee, "taa_render_samples"):
+    scene.eevee.taa_render_samples = 16
 scene.render.fps=24
 scene.frame_start=1
 scene.frame_end=120
