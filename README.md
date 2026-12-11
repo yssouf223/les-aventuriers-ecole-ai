@@ -21,3 +21,12 @@ Publication visée : chaque samedi à 18 h (heure de Bamako). L'activation de la
 
 ## État du projet
 Initialisation du dépôt. Les fournisseurs de génération vidéo, voix et publication seront intégrés après vérification de leurs API, quotas et conditions d'accès.
+
+
+## Studio 3D — prototype sans crédits vidéo
+
+Un premier générateur de scène Blender réutilisable est disponible dans `studio/blender_starter.py`. Il crée une cour d'école, cinq personnages provisoires, une caméra, l'éclairage et une courte animation de démonstration.
+
+Pour lancer le rendu cloud gratuit de cette maquette, ouvrir [Blender 3D Starter Preview](https://github.com/yssouf223/les-aventuriers-ecole-ai/actions/workflows/blender-preview.yml), puis **Run workflow**. Le fichier Blender modifiable, une image et une courte vidéo MP4 seront fournis comme artefact si le workflow réussit.
+
+Consulter `studio/README_BLENDER.md` pour les détails et les limites. Cette maquette valide la chaîne de rendu ; elle ne constitue pas encore l'épisode complet ni les modèles finaux des personnages.
