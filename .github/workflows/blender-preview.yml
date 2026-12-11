@@ -1,0 +1,41 @@
+name: Blender 3D Starter Preview
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render-preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Récupérer le studio
+        uses: actions/checkout@v4
+
+      - name: Installer Blender et FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender ffmpeg
+
+      - name: Construire la scène 3D réutilisable
+        run: blender -b --python studio/blender_starter.py
+
+      - name: Rendre l'animation de démonstration
+        run: |
+          blender -b output/blender/aventuriers_starter.blend -a
+          ffmpeg -y -framerate 24 -i output/blender/frame_%04d.png \
+            -c:v libx264 -preset veryfast -crf 25 -pix_fmt yuv420p \
+            -movflags +faststart output/blender/preview.mp4
+
+      - name: Publier les fichiers de démonstration
+        uses: actions/upload-artifact@v4
+        with:
+          name: aventuriers-studio-3d-preview
+          path: |
+            output/blender/preview.mp4
+            output/blender/preview.png
+            output/blender/aventuriers_starter.blend
+          if-no-files-found: error
+          retention-days: 7
