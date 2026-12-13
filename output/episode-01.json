@@ -1,0 +1,248 @@
+{
+  "series": "Les Aventuriers de l'École",
+  "season": 1,
+  "episode": 1,
+  "title": "Le premier jour de Noé",
+  "premise": "Noé veut faire une entrée inoubliable à l'École Horizon, mais son plan attire l'attention de toute l'école.",
+  "created_at": "2026-12-13T07:29:05.824749+00:00",
+  "format": "16:9",
+  "target_resolution": "1920x1080",
+  "cast_bible": {
+    "Noé": {
+      "age": 12,
+      "role": "protagoniste",
+      "traits": [
+        "inventif",
+        "imaginatif",
+        "débrouillard",
+        "agit avant de réfléchir"
+      ],
+      "visual_lock": "visage enfantin de 12 ans, cheveux bruns courts légèrement ébouriffés, silhouette moyenne, tenue décontractée colorée, conserver exactement le même visage, la même coiffure et les mêmes proportions"
+    },
+    "Lina": {
+      "age": 12,
+      "role": "amie",
+      "traits": [
+        "intelligente",
+        "observatrice",
+        "courageuse",
+        "aime avoir raison"
+      ],
+      "visual_lock": "visage enfantin de 12 ans, cheveux bruns longs attachés en queue-de-cheval, silhouette moyenne, tenue pratique colorée, conserver exactement le même visage, la même coiffure et les mêmes proportions"
+    },
+    "Sami": {
+      "age": 11,
+      "role": "ami inventeur",
+      "traits": [
+        "passionné de sciences et technologie",
+        "curieux",
+        "ses inventions dérapent souvent"
+      ],
+      "visual_lock": "visage enfantin de 11 ans, cheveux noirs courts, lunettes rondes, silhouette mince, vêtements pratiques avec détails technologiques, conserver exactement le même visage et les mêmes proportions"
+    },
+    "Zoé": {
+      "age": 12,
+      "role": "amie sportive",
+      "traits": [
+        "énergique",
+        "drôle",
+        "intrépide",
+        "agit vite"
+      ],
+      "visual_lock": "visage enfantin de 12 ans, cheveux roux attachés, silhouette sportive, tenue de sport colorée, conserver exactement le même visage et les mêmes proportions"
+    },
+    "Tom": {
+      "age": 11,
+      "role": "ami comique",
+      "traits": [
+        "gentil",
+        "gourmand",
+        "maladroit",
+        "excuses improbables"
+      ],
+      "visual_lock": "visage enfantin de 11 ans, cheveux châtains bouclés, silhouette un peu ronde, vêtements confortables, conserver exactement le même visage et les mêmes proportions"
+    },
+    "M. Martin": {
+      "role": "enseignant",
+      "traits": [
+        "strict mais attachant"
+      ],
+      "visual_lock": "adulte, cheveux bruns, lunettes discrètes, tenue d'enseignant sobre, identité constante"
+    },
+    "Mme Rose": {
+      "role": "directrice",
+      "traits": [
+        "intelligente",
+        "autoritaire",
+        "drôle"
+      ],
+      "visual_lock": "adulte, coiffure soignée, tenue professionnelle élégante, identité constante"
+    },
+    "Papi Jo": {
+      "role": "grand-père",
+      "traits": [
+        "excentrique",
+        "conseils surprenants"
+      ],
+      "visual_lock": "grand-père souriant, cheveux gris, vêtements confortables, identité constante"
+    },
+    "Mère de Noé": {
+      "role": "parent",
+      "traits": [
+        "affectueuse",
+        "voit clair dans les bêtises de Noé"
+      ],
+      "visual_lock": "adulte, apparence chaleureuse, tenue contemporaine, identité constante"
+    }
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "label": "Ouverture",
+      "duration_seconds": 36,
+      "action": "Présenter l'école, les amis et une situation immédiatement drôle.",
+      "visual_prompt": "Animation 3D familiale cinématographique, école contemporaine lumineuse, expressions faciales lisibles, mouvements corporels naturels, caméra fluide. Personnages présents: Noé, Lina, Sami, Zoé, Tom. Action: Présenter l'école, les amis et une situation immédiatement drôle.. Respecter strictement les fiches d'identité des personnages; aucun texte incrusté.",
+      "dialogue": [
+        {
+          "character": "Noé",
+          "line": "J'ai une idée ! Enfin… je crois."
+        },
+        {
+          "character": "Lina",
+          "line": "Avant de foncer, on pourrait peut-être réfléchir deux secondes ?"
+        },
+        {
+          "character": "Tom",
+          "line": "Je réfléchis mieux quand j'ai quelque chose à manger."
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "label": "Déclencheur",
+      "duration_seconds": 40,
+      "action": "Noé veut faire une entrée inoubliable à l'École Horizon, mais son plan attire l'attention de toute l'école.",
+      "visual_prompt": "Animation 3D familiale cinématographique, école contemporaine lumineuse, expressions faciales lisibles, mouvements corporels naturels, caméra fluide. Personnages présents: Noé, Lina, Sami, Zoé, Tom. Action: Noé veut faire une entrée inoubliable à l'École Horizon, mais son plan attire l'attention de toute l'école.. Respecter strictement les fiches d'identité des personnages; aucun texte incrusté.",
+      "dialogue": [
+        {
+          "character": "Noé",
+          "line": "J'ai une idée ! Enfin… je crois."
+        },
+        {
+          "character": "Lina",
+          "line": "Avant de foncer, on pourrait peut-être réfléchir deux secondes ?"
+        },
+        {
+          "character": "Tom",
+          "line": "Je réfléchis mieux quand j'ai quelque chose à manger."
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "label": "Tentative",
+      "duration_seconds": 36,
+      "action": "Noé propose une solution qui semble brillante, mais crée un nouvel imprévu.",
+      "visual_prompt": "Animation 3D familiale cinématographique, école contemporaine lumineuse, expressions faciales lisibles, mouvements corporels naturels, caméra fluide. Personnages présents: Noé, Lina, Sami, Zoé, Tom. Action: Noé propose une solution qui semble brillante, mais crée un nouvel imprévu.. Respecter strictement les fiches d'identité des personnages; aucun texte incrusté.",
+      "dialogue": [
+        {
+          "character": "Noé",
+          "line": "J'ai une idée ! Enfin… je crois."
+        },
+        {
+          "character": "Lina",
+          "line": "Avant de foncer, on pourrait peut-être réfléchir deux secondes ?"
+        },
+        {
+          "character": "Tom",
+          "line": "Je réfléchis mieux quand j'ai quelque chose à manger."
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "label": "Complications",
+      "duration_seconds": 40,
+      "action": "Les amis essaient plusieurs approches. Chacun apporte une idée liée à sa personnalité.",
+      "visual_prompt": "Animation 3D familiale cinématographique, école contemporaine lumineuse, expressions faciales lisibles, mouvements corporels naturels, caméra fluide. Personnages présents: Noé, Lina, Sami, Zoé, Tom. Action: Les amis essaient plusieurs approches. Chacun apporte une idée liée à sa personnalité.. Respecter strictement les fiches d'identité des personnages; aucun texte incrusté.",
+      "dialogue": [
+        {
+          "character": "Noé",
+          "line": "J'ai une idée ! Enfin… je crois."
+        },
+        {
+          "character": "Lina",
+          "line": "Avant de foncer, on pourrait peut-être réfléchir deux secondes ?"
+        },
+        {
+          "character": "Tom",
+          "line": "Je réfléchis mieux quand j'ai quelque chose à manger."
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "label": "Déclic",
+      "duration_seconds": 36,
+      "action": "Lina observe un détail que les autres avaient négligé.",
+      "visual_prompt": "Animation 3D familiale cinématographique, école contemporaine lumineuse, expressions faciales lisibles, mouvements corporels naturels, caméra fluide. Personnages présents: Noé, Lina, Sami, Zoé, Tom. Action: Lina observe un détail que les autres avaient négligé.. Respecter strictement les fiches d'identité des personnages; aucun texte incrusté.",
+      "dialogue": [
+        {
+          "character": "Noé",
+          "line": "J'ai une idée ! Enfin… je crois."
+        },
+        {
+          "character": "Lina",
+          "line": "Avant de foncer, on pourrait peut-être réfléchir deux secondes ?"
+        },
+        {
+          "character": "Tom",
+          "line": "Je réfléchis mieux quand j'ai quelque chose à manger."
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "label": "Résolution",
+      "duration_seconds": 36,
+      "action": "Le groupe coopère et règle le problème sans humilier personne.",
+      "visual_prompt": "Animation 3D familiale cinématographique, école contemporaine lumineuse, expressions faciales lisibles, mouvements corporels naturels, caméra fluide. Personnages présents: Noé, Lina, Sami, Zoé, Tom. Action: Le groupe coopère et règle le problème sans humilier personne.. Respecter strictement les fiches d'identité des personnages; aucun texte incrusté.",
+      "dialogue": [
+        {
+          "character": "Noé",
+          "line": "J'ai une idée ! Enfin… je crois."
+        },
+        {
+          "character": "Lina",
+          "line": "Avant de foncer, on pourrait peut-être réfléchir deux secondes ?"
+        },
+        {
+          "character": "Tom",
+          "line": "Je réfléchis mieux quand j'ai quelque chose à manger."
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "label": "Chute",
+      "duration_seconds": 36,
+      "action": "Une dernière plaisanterie ouvre sur la prochaine aventure.",
+      "visual_prompt": "Animation 3D familiale cinématographique, école contemporaine lumineuse, expressions faciales lisibles, mouvements corporels naturels, caméra fluide. Personnages présents: Noé, Lina, Sami, Zoé, Tom. Action: Une dernière plaisanterie ouvre sur la prochaine aventure.. Respecter strictement les fiches d'identité des personnages; aucun texte incrusté.",
+      "dialogue": [
+        {
+          "character": "Noé",
+          "line": "J'ai une idée ! Enfin… je crois."
+        },
+        {
+          "character": "Lina",
+          "line": "Avant de foncer, on pourrait peut-être réfléchir deux secondes ?"
+        },
+        {
+          "character": "Tom",
+          "line": "Je réfléchis mieux quand j'ai quelque chose à manger."
+        }
+      ]
+    }
+  ],
+  "production_note": "Préproduction uniquement : dialogues de maquette, storyboard à développer et animation non générée."
+}
